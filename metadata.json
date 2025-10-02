@@ -1,0 +1,5 @@
+{
+  "name": "Auction Iraq",
+  "description": "A web application for a Telegram bot that allows users to create auction listings for items. It features AI-powered description generation to help users create compelling listings quickly.",
+  "requestFramePermissions": []
+}

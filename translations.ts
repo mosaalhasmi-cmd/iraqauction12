@@ -1,0 +1,128 @@
+export type Language = 'en' | 'ar';
+
+export const translations = {
+  en: {
+    header: {
+      title: 'Auction Iraq',
+      subtitle: 'Create a new gift auction.',
+    },
+    login: {
+      title: 'Admin Login',
+      usernameLabel: 'Username',
+      passwordLabel: 'Password',
+      button: 'Login',
+      error: 'Invalid username or password. Please try again.',
+      switchToSignup: "Don't have an account? Sign Up",
+    },
+    signup: {
+      title: 'Create Account',
+      usernameLabel: 'Username',
+      passwordLabel: 'Password',
+      confirmPasswordLabel: 'Confirm Password',
+      button: 'Sign Up',
+      switchToLogin: 'Already have an account? Log In',
+      success: 'Account created successfully! Logging you in.',
+      error: 'Failed to create account.',
+      validation: {
+        usernameExists: 'This username is already taken.',
+        passwordsMismatch: 'Passwords do not match.',
+        passwordTooShort: 'Password must be at least 6 characters long.',
+        usernameTooShort: 'Username must be at least 3 characters long.',
+      },
+    },
+    form: {
+      title: 'Create New Auction',
+      giftLinkLabel: 'Gift Link',
+      giftLinkPlaceholder: 'e.g., http://t.me/nft/namegift-123',
+      priceLabel: 'Starting Price',
+      pricePlaceholder: 'e.g., 150000',
+      currencyLabel: 'Currency',
+      durationLabel: 'Auction Duration',
+      durationOptions: [
+        { value: '1', label: '1 Day' },
+        { value: '3', label: '3 Days' },
+        { value: '7', label: '7 Days' },
+        { value: '14', label: '14 Days' },
+      ],
+      currencyOptions: [
+        { value: 'IQD', label: 'IQD' },
+        { value: 'TON', label: 'TON' },
+      ],
+      validationError: 'Please fill in all required fields: Gift Link and Starting Price.',
+      submitSuccess: 'Auction submitted for approval! You can now close this window.',
+      submitError: 'Failed to send data to Telegram. Please try again.',
+      submitSuccessSimulation: 'Auction submitted for approval! (Simulation)',
+    },
+    buttons: {
+      create: 'Create Auction',
+      submitting: 'Submitting...',
+      cooldown: 'On Cooldown',
+    },
+    cooldown: {
+      title: 'You can create a new auction soon!',
+      message: 'To ensure fair usage, please wait. Next auction available in:',
+    },
+  },
+  ar: {
+    header: {
+      title: 'مزاد العراق',
+      subtitle: 'إنشاء مزاد هدية جديد.',
+    },
+    login: {
+      title: 'تسجيل دخول المشرف',
+      usernameLabel: 'اسم المستخدم',
+      passwordLabel: 'كلمة المرور',
+      button: 'تسجيل الدخول',
+      error: 'اسم المستخدم أو كلمة المرور غير صالحة. يرجى المحاولة مرة أخرى.',
+      switchToSignup: 'ليس لديك حساب؟ أنشئ حسابًا',
+    },
+    signup: {
+      title: 'إنشاء حساب جديد',
+      usernameLabel: 'اسم المستخدم',
+      passwordLabel: 'كلمة المرور',
+      confirmPasswordLabel: 'تأكيد كلمة المرور',
+      button: 'إنشاء حساب',
+      switchToLogin: 'هل لديك حساب بالفعل؟ تسجيل الدخول',
+      success: 'تم إنشاء الحساب بنجاح! جاري تسجيل دخولك.',
+      error: 'فشل في إنشاء الحساب.',
+      validation: {
+        usernameExists: 'اسم المستخدم هذا مستخدم بالفعل.',
+        passwordsMismatch: 'كلمتا المرور غير متطابقتين.',
+        passwordTooShort: 'يجب أن تتكون كلمة المرور من 6 أحرف على الأقل.',
+        usernameTooShort: 'يجب أن يتكون اسم المستخدم من 3 أحرف على الأقل.',
+      },
+    },
+    form: {
+      title: 'إنشاء مزاد جديد',
+      giftLinkLabel: 'رابط الهدية',
+      giftLinkPlaceholder: 'مثال: http://t.me/nft/namegift-123',
+      priceLabel: 'السعر المبدئي',
+      pricePlaceholder: 'مثال: 150000',
+      currencyLabel: 'العملة',
+      durationLabel: 'مدة المزاد',
+      durationOptions: [
+        { value: '1', label: 'يوم واحد' },
+        { value: '3', label: '3 أيام' },
+        { value: '7', label: '7 أيام' },
+        { value: '14', label: '14 يومًا' },
+      ],
+      currencyOptions: [
+        { value: 'IQD', label: 'دينار عراقي' },
+        { value: 'TON', label: 'تون' },
+      ],
+      validationError: 'يرجى ملء جميع الحقول المطلوبة: رابط الهدية والسعر المبدئي.',
+      submitSuccess: 'تم إرسال المزاد للموافقة! يمكنك الآن إغلاق هذه النافذة.',
+      submitError: 'فشل إرسال البيانات إلى تيليجرام. يرجى المحاولة مرة أخرى.',
+      submitSuccessSimulation: 'تم إرسال المزاد للموافقة! (محاكاة)',
+    },
+    buttons: {
+      create: 'إنشاء مزاد',
+      submitting: 'جارٍ الإرسال...',
+      cooldown: 'في فترة الانتظار',
+    },
+    cooldown: {
+      title: 'يمكنك إنشاء مزاد جديد قريبًا!',
+      message: 'لضمان الاستخدام العادل، يرجى الانتظار. المزاد التالي متاح في:',
+    },
+  },
+};
